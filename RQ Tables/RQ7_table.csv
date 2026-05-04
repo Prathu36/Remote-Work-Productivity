@@ -1,0 +1,5 @@
+Criteria,RandomForest,Linear
+Performance,5,3
+Interpretability,3,5
+Robustness,5,3
+Cost,3,5

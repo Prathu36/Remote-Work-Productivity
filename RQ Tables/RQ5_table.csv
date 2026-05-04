@@ -1,0 +1,4 @@
+Model,Rank_MAE,Rank_RMSE,Rank_R2
+Linear Regression,3.0,3.0,3.0
+Random Forest,1.0,1.0,1.0
+SVM,2.0,2.0,2.0
